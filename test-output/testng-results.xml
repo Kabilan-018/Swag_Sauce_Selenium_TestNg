@@ -1,69 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="12" passed="12" failed="0" skipped="0">
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-12-03T18:51:00 IST" name="Default suite" finished-at="2025-12-03T18:51:05 IST" duration-ms="4583">
+  <suite started-at="2025-12-04T16:22:30 IST" name="Suite" finished-at="2025-12-04T16:22:41 IST" duration-ms="11529">
     <groups>
     </groups>
-    <test started-at="2025-12-03T18:51:00 IST" name="Default test" finished-at="2025-12-03T18:51:05 IST" duration-ms="4583">
-      <class name="Test_Class.Test_Class">
-        <test-method is-config="true" signature="start()[pri:0, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:00 IST" name="start" finished-at="2025-12-03T18:51:04 IST" duration-ms="3828" status="PASS">
+    <test started-at="2025-12-04T16:22:30 IST" name="Swag-Test" finished-at="2025-12-04T16:22:41 IST" duration-ms="11529">
+      <class name="Test_Class.Test_case1">
+        <test-method is-config="true" signature="start()[pri:0, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:30 IST" name="start" finished-at="2025-12-04T16:22:34 IST" duration-ms="4388" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- start -->
-        <test-method signature="Validate_MainPage_Tile()[pri:1, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="Validate_MainPage_Tile" finished-at="2025-12-03T18:51:04 IST" duration-ms="19" status="PASS">
+        <test-method signature="Validate_MainPage_Tile()[pri:1, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:34 IST" name="Validate_MainPage_Tile" finished-at="2025-12-04T16:22:34 IST" duration-ms="21" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Validate_MainPage_Tile -->
-        <test-method signature="Validate_LoginPage()[pri:2, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="Validate_LoginPage" finished-at="2025-12-03T18:51:04 IST" duration-ms="38" status="PASS">
+        <test-method signature="Validate_LoginPage()[pri:2, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:34 IST" name="Validate_LoginPage" finished-at="2025-12-04T16:22:34 IST" duration-ms="27" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- Validate_LoginPage -->
-        <test-method signature="test1()[pri:3, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test1" finished-at="2025-12-03T18:51:04 IST" duration-ms="86" status="PASS">
+        <test-method signature="Product_page_Operations()[pri:3, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:34 IST" name="Product_page_Operations" finished-at="2025-12-04T16:22:36 IST" duration-ms="2130" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- test1 -->
-        <test-method signature="test2()[pri:4, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test2" finished-at="2025-12-03T18:51:04 IST" duration-ms="43" status="PASS">
+        </test-method> <!-- Product_page_Operations -->
+        <test-method signature="Cart_Page_Func()[pri:4, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:36 IST" name="Cart_Page_Func" finished-at="2025-12-04T16:22:37 IST" duration-ms="461" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- test2 -->
-        <test-method signature="test3()[pri:5, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test3" finished-at="2025-12-03T18:51:04 IST" duration-ms="16" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test3 -->
-        <test-method signature="test4()[pri:6, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test4" finished-at="2025-12-03T18:51:04 IST" duration-ms="58" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test4 -->
-        <test-method signature="test5()[pri:7, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test5" finished-at="2025-12-03T18:51:04 IST" duration-ms="65" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test5 -->
-        <test-method signature="test6()[pri:8, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test6" finished-at="2025-12-03T18:51:04 IST" duration-ms="65" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test6 -->
-        <test-method signature="test7()[pri:9, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test7" finished-at="2025-12-03T18:51:04 IST" duration-ms="49" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test7 -->
-        <test-method signature="test8()[pri:10, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:04 IST" name="test8" finished-at="2025-12-03T18:51:05 IST" duration-ms="71" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test8 -->
-        <test-method signature="test9()[pri:11, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:05 IST" name="test9" finished-at="2025-12-03T18:51:05 IST" duration-ms="135" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test9 -->
-        <test-method signature="test10()[pri:12, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:05 IST" name="test10" finished-at="2025-12-03T18:51:05 IST" duration-ms="61" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- test10 -->
-        <test-method is-config="true" signature="afterclass()[pri:0, instance:Test_Class.Test_Class@662ac478]" started-at="2025-12-03T18:51:05 IST" name="afterclass" finished-at="2025-12-03T18:51:05 IST" duration-ms="1" status="PASS">
+        </test-method> <!-- Cart_Page_Func -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:Test_Class.Test_case1@dd05255]" started-at="2025-12-04T16:22:37 IST" name="afterclass" finished-at="2025-12-04T16:22:37 IST" duration-ms="293" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- afterclass -->
-      </class> <!-- Test_Class.Test_Class -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+      </class> <!-- Test_Class.Test_case1 -->
+      <class name="Test_Class.Test_case2">
+        <test-method is-config="true" signature="start()[pri:0, instance:Test_Class.Test_case2@5aa9e4eb]" started-at="2025-12-04T16:22:37 IST" name="start" finished-at="2025-12-04T16:22:40 IST" duration-ms="3409" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- start -->
+        <test-method signature="Test1()[pri:0, instance:Test_Class.Test_case2@5aa9e4eb]" started-at="2025-12-04T16:22:40 IST" name="Test1" finished-at="2025-12-04T16:22:41 IST" duration-ms="411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Test1 -->
+        <test-method is-config="true" signature="afterclass()[pri:0, instance:Test_Class.Test_case2@5aa9e4eb]" started-at="2025-12-04T16:22:41 IST" name="afterclass" finished-at="2025-12-04T16:22:41 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterclass -->
+      </class> <!-- Test_Class.Test_case2 -->
+    </test> <!-- Swag-Test -->
+  </suite> <!-- Suite -->
 </testng-results>

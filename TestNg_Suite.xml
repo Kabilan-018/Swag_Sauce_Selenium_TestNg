@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <suite parallel="false" name="Suite">
-  <test name="Test">
+<listeners>
+    <listener class-name="Test_Class.TestListerner"/>
+</listeners>
+  <test name="Swag-Test">
     <classes>
-      
+      <class name = "Test_Class.Test_case1"></class>
+      <class name = "Test_Class.Test_case2"></class>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

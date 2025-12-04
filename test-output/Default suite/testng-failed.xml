@@ -6,8 +6,11 @@
       <class name="Test_Class.Test_Class">
         <methods>
           <include name="afterclass"/>
+          <include name="Validate_MainPage_Tile"/>
+          <include name="Product_page_Operations"/>
+          <include name="Cart_Page_Func"/>
           <include name="start"/>
-          <include name="test4"/>
+          <include name="Validate_LoginPage"/>
         </methods>
       </class> <!-- Test_Class.Test_Class -->
     </classes>

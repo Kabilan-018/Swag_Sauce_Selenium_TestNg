@@ -9,6 +9,7 @@ import POM_files.Product_Page_POM;
 
 import static org.testng.Assert.assertEquals;
 
+import java.io.IOException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
@@ -18,7 +19,7 @@ import org.testng.annotations.BeforeClass;
 
 
 
-public class Test_Class {
+public class Test_case1 {
 	
 	
 	 WebDriver dr;
@@ -29,17 +30,17 @@ public class Test_Class {
 	
 	
 	  @BeforeClass
-	  public void start() {
-		  System.out.println("hello");
+	  public void start() throws IOException {
+//		  System.out.println("hello");
 		  driver = new Driver_Class("https://www.saucedemo.com");
 		  
-		   dr = driver.launch_browser();
+		  dr = driver.launch_browser();
 		  login = new Launch_Login_POM(dr);
 		  product = new Product_Page_POM(dr);
 		  cart = new Add_to_cart_POM(dr); 
 		  
-		  login.input_username("standard_user");
-		  login.input_password("secret_sauce");
+		  login.input_username(Driver_Class.Excel_Data(1, 0));
+		  login.input_password(Driver_Class.Excel_Data(1, 1));
 		  login.clickBtn();
 	  }
 		
@@ -54,66 +55,31 @@ public class Test_Class {
 	  }
 	  
 	  @Test(priority = 3)
-	  public void test1() {
+	  public void Product_page_Operations() throws InterruptedException {
+		  Thread.sleep(2000);
 		  product.Select_dropdown();
-	  }
-	 
-	  @Test(priority = 4)
-	  public void test2() {
 		  product.Select_option();
-	  }
-	  
-	  @Test(priority = 5)
-	  public void test3() {
 		  String pagename = product.Validate_ProductPage();
 		  System.out.println(pagename);
 		  assertEquals("Products", pagename);  // Add to cart number to change
 	  }
-	  
-	  
-	  @Test(priority = 6)
-	  public void test4() {
+	 
+	  @Test(priority = 4)
+	  public void Cart_Page_Func() {
 		  product.ClickBtn();
-	  }
-	  
-	 
-	 
-	  @Test(priority = 7)
-	  public void test5() {
 		  cart.CheckOut_Button();
-	  }
-	  
-	  @Test(priority = 8)
-	  public void test6() {
 		  cart.setFirst_name("Standard");
-	  }
-	  
-	  @Test(priority = 9)
-	  public void test7() {
 		  cart.setLast_name("Sauce");
-	  }
-	  
-	  @Test(priority = 10)
-	  public void test8() {
 		  cart.setZipCode("600393");
-	  }
-	  
-	  @Test(priority = 11)
-	  public void test9() {
 		  cart.setContinueBtn();
-	  }
-	  
-	  @Test(priority = 12)
-	  public void test10() {
 		  cart.setFinishBtn();
+		  assertEquals("Thank you for your order!",cart.Successful_Order());
 	  }
 	  
-	  
-	  
-	  
+	 
 	  @AfterClass
 	  public void afterclass() {
-		  
+		  dr.quit();
 	  }
 
 }

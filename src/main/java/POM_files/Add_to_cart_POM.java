@@ -1,5 +1,6 @@
 package POM_files;
 
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.FindBy;
@@ -63,5 +64,8 @@ public class Add_to_cart_POM {
 		FinishBtn.click();
 	}
 	
+	public String Successful_Order() {
+		return dr.findElement(By.xpath("//h2[@class=\"complete-header\"]")).getText();
+	}
 	
 }
